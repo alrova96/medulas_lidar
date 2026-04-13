@@ -11,13 +11,22 @@
 
 ---
 
-## Abstract
+![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+[![DOI](https://img.shields.io/badge/DOI-10.20350%2FdigitalCSIC%2F17775-blue)](https://doi.org/10.20350/digitalCSIC/17775)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![UAV Lidar](https://img.shields.io/badge/UAV-Lidar-green?logo=drone)
+
+---
+
+## 📋 Abstract
 
 Obtaining high-resolution spatial data to monitor post-fire impacts in environmentally and historically sensitive areas is essential for both heritage conservation and environmental assessment. The *Las Médulas Post-Fire lidar dataset* was acquired in September and November 2025, immediately after the wildfire that affected this UNESCO World Heritage Cultural Landscape in northwestern Spain. Las Médulas, the largest Roman gold-mining complex in the ancient world, is characterised by extensive hydraulic infrastructures and a distinctive geomorphology shaped by the *ruina montium* technique. The dataset includes UAV-based lidar point clouds and derived topographic products such as Digital Terrain Models (DTMs), Digital Surface Models (DSMs) and RGB orthomosaics, suitable for 3D reconstruction of the archaeological and natural landscape. These products document post-fire terrain conditions, vegetation loss and erosional patterns, while preserving fine-scale mining landforms. All files are openly accessible in a structured repository, providing a reproducible resource for research on cultural heritage management, ecological recovery, geomorphology and risk assessment in Mediterranean mountain environments.
 
 ---
 
-## Repository overview
+## 📁 Repository overview
 
 This repository contains the Python notebooks and reference geospatial data used to automate the tiling of the *Las Médulas Post-Fire lidar dataset* into standardised spatial grids. The workflow subdivides all lidar-derived layers (DTM, DSM, DOM, and LAZ point clouds) into regular tiles using GeoPandas, Rasterio and laspy, following the scheme described in the associated manuscript.
 
@@ -40,7 +49,7 @@ medulas_sd/
 
 ---
 
-## Tiling scheme
+## 🗺️ Tiling scheme
 
 The figure below shows the two-level tiling scheme applied to the dataset, displayed over an OpenStreetMap basemap. The black solid line delineates the official boundary of the Las Médulas Cultural Heritage Site (BIC). The **red grid** (2×2 km) was used for DTM and DSM products; the **blue grid** (1×1 km) was used for LAZ point clouds and DOM orthomosaics. Each tile is labelled with its unique identifier. All layers are in the ETRS89 / UTM Zone 29N projection (EPSG:25829).
 
@@ -48,7 +57,7 @@ The figure below shows the two-level tiling scheme applied to the dataset, displ
 
 ---
 
-## Notebooks
+## 📓 Notebooks
 
 | # | Notebook | Input | Output |
 |---|---|---|---|
@@ -59,7 +68,7 @@ The figure below shows the two-level tiling scheme applied to the dataset, displ
 
 All outputs follow the naming convention `<Product>_LasMedulas_Tile_<ID>.<ext>` and are delivered in EPSG:25829.
 
-### Path configuration
+### ⚙️ Path configuration
 
 Each notebook has a **Section 1 — Path configuration** cell. Before running, update the two paths marked with `<- UPDATE THIS`:
 
@@ -76,20 +85,20 @@ carpeta_salida = r"D:\YOUR\PATH\TO\OUTPUT"
 
 ---
 
-## Data availability
+## 📦 Data availability
 
 The full *Las Médulas Post-Fire lidar dataset* (~273 GB) is openly available at:
 
 > Navarro, G., García-Davalillo, J.C., Pecharromán, J.L., Tovar-Sánchez, A., Gumiel, J.C., Madrigal, J., Galindo, I. & Román, A. (2025). *Post-fire UAV lidar dataset of the Las Médulas Cultural Heritage Site (León, Spain)*. DIGITAL.CSIC. [https://doi.org/10.20350/digitalCSIC/17775](https://doi.org/10.20350/digitalCSIC/17775)
 
 The repository contains:
-- **DTM and DSM** — GeoTIFF rasters tiled at 2×2 km (~33 GB total)
-- **DOM orthomosaics** — RGB GeoTIFF tiled at 1×1 km (~119 GB total)
-- **LAZ point clouds** — compressed LAS tiled at 1×1 km (~121 GB total; ~15.47 billion points across 37 flights)
+- 🏔️ **DTM and DSM** — GeoTIFF rasters tiled at 2×2 km (~33 GB total)
+- 🛰️ **DOM orthomosaics** — RGB GeoTIFF tiled at 1×1 km (~119 GB total)
+- ☁️ **LAZ point clouds** — compressed LAS tiled at 1×1 km (~121 GB total; ~15.47 billion points across 37 flights)
 
 ---
 
-## Installation
+## 🛠️ Installation
 
 ### Option A — pip
 
@@ -112,7 +121,7 @@ jupyter notebook notebooks/
 
 ---
 
-## Citation
+## 📄 Citation
 
 If you use this code or dataset in your work, please cite:
 
@@ -124,14 +133,14 @@ of Las Médulas World Heritage Cultural Landscape (NW Spain). [Journal, under re
 
 ---
 
-## License
+## ⚖️ License
 
 The code in this repository is released under the [MIT License](LICENSE).  
 The dataset is released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 
-## Acknowledgements
+## 🙏 Acknowledgements
 
 We thank the Fundación Las Médulas for granting access and logistical support to conduct this work within the protected BIC area. This study represents a contribution to the CSIC Scientific-Technical Advisory Group for Emergency Crises (GADE-CSIC, Spain).
 

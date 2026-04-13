@@ -22,7 +22,7 @@
 
 ## 📋 Abstract
 
-Obtaining high-resolution spatial data to monitor post-fire impacts in environmentally and historically sensitive areas is essential for both heritage conservation and environmental assessment. The *Las Médulas Post-Fire lidar dataset* was acquired in September and November 2025, immediately after the wildfire that affected this UNESCO World Heritage Cultural Landscape in northwestern Spain. Las Médulas, the largest Roman gold-mining complex in the ancient world, is characterised by extensive hydraulic infrastructures and a distinctive geomorphology shaped by the *ruina montium* technique. The dataset includes UAV-based lidar point clouds and derived topographic products such as Digital Terrain Models (DTMs), Digital Surface Models (DSMs) and RGB orthomosaics, suitable for 3D reconstruction of the archaeological and natural landscape. These products document post-fire terrain conditions, vegetation loss and erosional patterns, while preserving fine-scale mining landforms. All files are openly accessible in a structured repository, providing a reproducible resource for research on cultural heritage management, ecological recovery, geomorphology and risk assessment in Mediterranean mountain environments.
+Obtaining high-resolution spatial data to monitor post-fire impacts in environmentally and historically sensitive areas is essential for both heritage conservation and environmental assessment. The "Las Médulas Post-Fire lidar dataset" was acquired in September and November 2025, immediately after the wildfire that affected this UNESCO World Heritage Cultural Landscape in northwestern Spain. Las Médulas, the largest Roman gold-mining complex in the ancient world, is characterized by extensive hydraulic infrastructures and a distinctive geomorphology shaped by the *ruina montium* technique. The dataset includes UAV-based lidar point clouds and derived topographic products such as Digital Elevation Models (DEMs), Digital Surface Models (DSMs) and RGB orthomosaics, suitable for 3D reconstruction of the archaeological and natural landscape. These products document post-fire terrain conditions, vegetation loss and erosional patterns, while preserving fine-scale mining landforms. All files are openly accessible in a structured repository, providing a reproducible resource for research on cultural heritage management, ecological recovery, geomorphology and risk assessment in Mediterranean mountain environments.
 
 ---
 
@@ -33,7 +33,7 @@ This repository contains the Python notebooks and reference geospatial data used
 ```
 medulas_sd/
 ├── data/                                        # Reference shapefiles and tile index
-│   ├── teselas_BIC_2x2km_EPSG25829.*            # 2×2 km tile grid (DTM / DSM)
+│   ├── teselas_BIC_2x2km_EPSG25829.*            # 2×2 km tile grid (DEM / DSM)
 │   ├── subteselas_BIC_1x1km_EPSG25829.*         # 1×1 km tile grid (DOM / LAZ)
 │   ├── BIC_LasMedulas.*                         # Official BIC boundary shapefile
 │   ├── teselas_BIC_2x2km_EPSG25829_info.csv     # Tile attribute table (2×2 km)
@@ -41,10 +41,10 @@ medulas_sd/
 │   ├── figura_3_teselas_EPSG25829.png           # Tiling scheme figure
 │   └── manuscript.docx                          # Associated manuscript (in review)
 └── notebooks/
-    ├── 01_average_dem_by_tile.ipynb             # Average DTM rasters by 2×2 km tile
-    ├── 02_average_dsm_by_tile.ipynb             # Average DSM rasters by 2×2 km tile
-    ├── 03_clip_dom_orthomosaic_by_tile.ipynb    # Clip DOM orthomosaics by 1×1 km tile
-    └── 04_clip_las_by_tile.ipynb               # Clip LAZ point clouds by 1×1 km tile
+    ├── 01_dem_by_tile.ipynb                     # Processing DEM rasters by 2×2 km tile
+    ├── 02_dsm_by_tile.ipynb                     # Processing DSM rasters by 2×2 km tile
+    ├── 03_dom_orthomosaic_by_tile.ipynb         # Processing DOM orthomosaics by 1×1 km tile
+    └── 04_las_by_tile.ipynb                     # Processing LAZ point clouds by 1×1 km tile
 ```
 
 ---
@@ -61,10 +61,10 @@ The figure below shows the two-level tiling scheme applied to the dataset, displ
 
 | # | Notebook | Input | Output |
 |---|---|---|---|
-| 01 | `01_average_dem_by_tile.ipynb` | Individual DTM rasters (0.5 m GeoTIFF) | One averaged DTM per 2×2 km tile |
-| 02 | `02_average_dsm_by_tile.ipynb` | Individual DSM rasters (GeoTIFF) | One averaged DSM per 2×2 km tile |
-| 03 | `03_clip_dom_orthomosaic_by_tile.ipynb` | Full RGB orthomosaic (GeoTIFF) | One clipped DOM per 1×1 km tile |
-| 04 | `04_clip_las_by_tile.ipynb` | Individual LAS/LAZ point clouds | One merged LAS per 1×1 km tile |
+| 01 | `01_dem_by_tile.ipynb` | Individual DEM rasters (0.5 m GeoTIFF) | One averaged DEM per 2×2 km tile |
+| 02 | `02_dsm_by_tile.ipynb` | Individual DSM rasters (GeoTIFF) | One averaged DSM per 2×2 km tile |
+| 03 | `03_dom_orthomosaic_by_tile.ipynb` | Full RGB orthomosaic (GeoTIFF) | One clipped DOM per 1×1 km tile |
+| 04 | `04_las_by_tile.ipynb` | Individual LAS/LAZ point clouds | One merged LAS per 1×1 km tile |
 
 All outputs follow the naming convention `<Product>_LasMedulas_Tile_<ID>.<ext>` and are delivered in EPSG:25829.
 
@@ -92,7 +92,7 @@ The full *Las Médulas Post-Fire lidar dataset* (~273 GB) is openly available at
 > Navarro, G., García-Davalillo, J.C., Pecharromán, J.L., Tovar-Sánchez, A., Gumiel, J.C., Madrigal, J., Galindo, I. & Román, A. (2025). *Post-fire UAV lidar dataset of the Las Médulas Cultural Heritage Site (León, Spain)*. DIGITAL.CSIC. [https://doi.org/10.20350/digitalCSIC/17775](https://doi.org/10.20350/digitalCSIC/17775)
 
 The repository contains:
-- 🏔️ **DTM and DSM** — GeoTIFF rasters tiled at 2×2 km (~33 GB total)
+- 🏔️ **DEM and DSM** — GeoTIFF rasters tiled at 2×2 km (~33 GB total)
 - 🛰️ **DOM orthomosaics** — RGB GeoTIFF tiled at 1×1 km (~119 GB total)
 - ☁️ **LAZ point clouds** — compressed LAS tiled at 1×1 km (~121 GB total; ~15.47 billion points across 37 flights)
 

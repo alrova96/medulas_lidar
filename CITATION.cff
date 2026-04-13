@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Post-fire lidar dataset and 3D reconstruction of Las Médulas World Heritage Cultural Landscape (NW Spain)"
+type: software
+license: MIT
+authors:
+  - family-names: Navarro
+    given-names: Gabriel
+    affiliation: "Institute of Marine Sciences of Andalusia (ICMAN-CSIC), Spain"
+    email: gabriel.navarro@csic.es
+  - family-names: García Davalillo
+    given-names: Juan Carlos
+    affiliation: "Geological and Mining Institute of Spain (CN IGME-CSIC), Spain"
+  - family-names: Pecharromán
+    given-names: Juan Luis
+    affiliation: "Institute of History (IH-CSIC), Spain"
+  - family-names: Tovar-Sánchez
+    given-names: Antonio
+    affiliation: "Institute of Marine Sciences of Andalusia (ICMAN-CSIC), Spain"
+  - family-names: Gumiel
+    given-names: Juan Carlos
+    affiliation: "Geological and Mining Institute of Spain (CN IGME-CSIC), Spain"
+  - family-names: Madrigal
+    given-names: Javier
+    affiliation: "Instituto de Ciencias Forestales (ICIFOR-INIA-CSIC), Spain"
+  - family-names: Galindo
+    given-names: Inés
+    affiliation: "Geological and Mining Institute of Spain (CN IGME-CSIC), Spain"
+  - family-names: Román
+    given-names: Alejandro
+    affiliation: "Institute of Marine Sciences of Andalusia (ICMAN-CSIC), Spain"
+date-released: 2025-11-01
+repository-code: "https://github.com/[PENDING]"
+references:
+  - type: data
+    title: "Post-fire UAV lidar dataset of the Las Médulas Cultural Heritage Site (León, Spain)"
+    authors:
+      - family-names: Navarro
+        given-names: Gabriel
+      - family-names: García Davalillo
+        given-names: Juan Carlos
+      - family-names: Pecharromán
+        given-names: Juan Luis
+      - family-names: Tovar-Sánchez
+        given-names: Antonio
+      - family-names: Gumiel
+        given-names: Juan Carlos
+      - family-names: Madrigal
+        given-names: Javier
+      - family-names: Galindo
+        given-names: Inés
+      - family-names: Román
+        given-names: Alejandro
+    doi: "10.20350/digitalCSIC/17775"
+    repository: "DIGITAL.CSIC"
+    year: 2025

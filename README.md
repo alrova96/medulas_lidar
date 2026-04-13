@@ -28,7 +28,7 @@ Obtaining high-resolution spatial data to monitor post-fire impacts in environme
 
 ## 📁 Repository overview
 
-This repository contains the Python notebooks and reference geospatial data used to automate the tiling of the *Las Médulas Post-Fire lidar dataset* into standardised spatial grids. The workflow subdivides all lidar-derived layers (DTM, DSM, DOM, and LAZ point clouds) into regular tiles using GeoPandas, Rasterio and laspy, following the scheme described in the associated manuscript.
+This repository contains the Python notebooks and reference geospatial data used to automate the tiling of the *Las Médulas Post-Fire lidar dataset* into standardised spatial grids. The workflow subdivides all lidar-derived layers (DEM, DSM, DOM, and LAZ point clouds) into regular tiles using GeoPandas, Rasterio and laspy, following the scheme described in the associated manuscript.
 
 ```
 medulas_sd/
